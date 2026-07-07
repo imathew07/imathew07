@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mateo
 
-<!--
-**imathew07/imathew07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at City College of San Francisco.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence
+- Software Development
+- Game Development
+
+## Currently Learning
+
+- Python
+- C++
+- Unity
+- Machine Learning
